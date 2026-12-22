@@ -57,11 +57,11 @@ I'm a Bachelor of Information Technology (BIT) student at Purbanchal University,
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
-  <a href="YOUR_HACKERRANK_PROFILE_URL">
+  <a href="https://www.hackerrank.com/profile/Arl07_2n">
     <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
   </a>
 
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:narayanaryal927@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 
