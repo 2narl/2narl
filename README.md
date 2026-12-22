@@ -37,6 +37,7 @@ I'm a Bachelor of Information Technology (BIT) student at Purbanchal University,
 <a href="https://coddy.tech/user/07arl2n">
   <img src="https://img.shields.io/badge/Coddy-My_Learning_Profile-6366F1?style=for-the-badge" />
 </a>
+
 ---
 
 ## 📊 GitHub Statistics
