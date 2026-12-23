@@ -47,6 +47,7 @@ I'm a Bachelor of Information Technology (BIT) student at Purbanchal University,
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2narl&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
+
 ---
 
 ## 🌐 Connect With Me
