@@ -1,0 +1,20 @@
+name: Update GitHub Stats
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # हरेक दिन राति १२ बजे (UTC) आफैँ अपडेट हुन्छ
+  workflow_dispatch: # तपाईंले चाहेको बेला आफैँ बटन थिचेर चलाउन मिल्ने
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate stats card
+        uses: anuraghazra/github-readme-stats@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
