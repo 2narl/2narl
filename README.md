@@ -43,9 +43,10 @@ I'm a Bachelor of Information Technology (BIT) student at Purbanchal University,
 ## 📊 GitHub Statistics
 
 <p align="center">
+  
   ![GitHub Stats](./profile/stats.svg)
-
-![Top Languages](./profile/top-langs.svg)
+  
+  ![Top Languages](./profile/top-langs.svg)
 </p>
 
 
