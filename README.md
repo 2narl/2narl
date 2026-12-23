@@ -43,8 +43,9 @@ I'm a Bachelor of Information Technology (BIT) student at Purbanchal University,
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=2narl&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2narl&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  ![GitHub Stats](./profile/stats.svg)
+
+![Top Languages](./profile/top-langs.svg)
 </p>
 
 
