@@ -3,7 +3,7 @@ name: Update GitHub Statistics
 
 on:
   schedule:
-    - cron: "25 13 * * *" 
+    - cron: "15 21 * * *" 
 
   workflow_dispatch:
 
