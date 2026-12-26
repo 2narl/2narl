@@ -52,6 +52,17 @@ I'm a Bachelor of Information Technology (BIT) student at Purbanchal University,
 
 ---
 
+
+## 🌐 My Portfolio
+
+<p align="center">
+  <a href="https://aryalnarayan.com.np/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-aryalnarayan.com.np-0A192F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My Portfolio">
+  </a>
+</p>
+
+---
+
 ## 🌐 Connect With Me
 
 <p align="left">
